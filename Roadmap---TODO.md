@@ -4,20 +4,18 @@
 1. Still depends on GTK+-2 and glib+-2.28 [1]
 2. Some reorganization and cleanup of the code. Some progrees here.
 
-## Short term plans. (Added 16/12/12)
-* Merge branch gobjectivising2.
+## Short term plans. (Added 16/12/12, updated 17/12/12)
+* Merge branch gobjectivising2. [Done: 17/12/12]
 * Porting the rest of preferences PraghaPreferences.
 * Change 'cwin' argument for a 'GtkWindow *parent' in all dialogs, and in the functions set/remove_watch_cursor(). The parent can be obtained with gtk_widget_get_toplevel() from any widget, avoiding 'cwin->mainwindow'.
 * Wish of a user on the wiki: Select the whole content (i.e. the present number) of the "Track No" and "Year" boxes in the "Edit tags" window after focusing or clicking into them.
 * Objectify pragha-playlist.c? (I would like, but it is unlikely)
  - The major impediment is 'cwin->backend' and 'cwin->cdbase'
+* Add a mutext to current tags stuct, to prevent the change while a thread are reading it. This would be many mutex. Any other option? [Added 17/12/12]
+ - See branch https://github.com/matiasdelellis/pragha/tree/ThreadSafe
 * Release Pragha 1.1.2.
 
-
 [1] We'll move definitely to GTK+-3 on pragha 1.4. Meanwhile, works perfectly with GTK+-3 (Compile with ./autogen.sh --with-gtk3 & make &), although using some old API. Discussed here: https://github.com/matiasdelellis/pragha/issues/32
-
-## TODO:
-* Add a mutext to current tags stuct, to prevent the change while a thread are reading it. This would be many mutex. Any other option?
 
 ## Ideas:
 * Exists a branch called devices, which aims to manage the devices as usb mass storage or MTP. Now only mount mass storage and adds the audio CD automatically when is inserted into the device. The plan is analyze the devices and generate a playlist like $home/.cache/pragha/[ID_DEV].pls, and then add it directly. Nothing more for now. Ideas?.
