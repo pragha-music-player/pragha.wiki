@@ -1,16 +1,23 @@
-# Roadmap to Pragha 1.2 (draft)
+# Roadmap to Pragha 1.2
 
 ## Those are the only current plans.
 1. Still depends on GTK+-2 and glib+-2.28 [1]
 2. Some reorganization and cleanup of the code. Some progrees here.
 
-## Short term plans. (Added 16/12/12, updated 17/12/12)
-* Merge branch gobjectivising2. [Done: 17/12/12]
+## Short term plans. (Updated 24/02/13)
 * Porting the rest of preferences PraghaPreferences.
-* Change 'cwin' argument for a 'GtkWindow *parent' in all dialogs, and in the functions set/remove_watch_cursor(). The parent can be obtained with gtk_widget_get_toplevel() from any widget, avoiding 'cwin->mainwindow'.
-* Wish of a user on the wiki: Select the whole content (i.e. the present number) of the "Track No" and "Year" boxes in the "Edit tags" window after focusing or clicking into them.
 * Objectify pragha-playlist.c? (I would like, but it is unlikely)
  - The major impediment is 'cwin->backend' and 'cwin->cdbase'
+* Find alternatives to cwin->cstate->curr_mobj, cplaylist->curr_seq_ref, etc.
+* Objectify PraghaRelatedInfo dialog , and try to update lyrics automatically.
+* Complete PraghaSidebar API, to add new tabs.. ie PraghaRelatedInfo ¿?
+* ...
+* Release Pragha 1.1.3
+
+## Pragha 1.1.2 released.
+* Merge branch gobjectivising2. [Done: 17/12/12]
+* Change 'cwin' argument for a 'GtkWindow *parent' in all dialogs, and in the functions set/remove_watch_cursor(). The parent can be obtained with gtk_widget_get_toplevel() from any widget, avoiding 'cwin->mainwindow'. [Done: Pragha 1.1.2]
+* Wish of a user on the wiki: Select the whole content (i.e. the present number) of the "Track No" and "Year" boxes in the "Edit tags" window after focusing or clicking into them. [Done: Pragha 1.1.2]
 * Add a mutext to current tags stuct, to prevent the change while a thread are reading it. This would be many mutex. Any other option? [Added 17/12/12]
  - See branch https://github.com/matiasdelellis/pragha/tree/ThreadSafe
 * Release Pragha 1.1.2.
