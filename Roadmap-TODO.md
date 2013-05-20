@@ -4,13 +4,16 @@
 1. Still depends on GTK+-2 and glib+-2.28 [1]
 2. Some reorganization and cleanup of the code. Some progrees here.
 
-## Short term plans. (Updated 24/02/13)
+## Short term plans. (Updated 20/05/13)
 * Porting the rest of preferences PraghaPreferences.
 * Objectify pragha-playlist.c? (I would like, but it is unlikely)
- - The major impediment is 'cwin->backend' and 'cwin->cdbase'
-* Find alternatives to cwin->cstate->curr_mobj, cplaylist->curr_seq_ref, etc.
+ - The major impediment is 'cwin->backend' and 'cwin->cdbase'. [20/05/13 - Almost fixed]
+* Find alternatives to cwin->cstate->curr_mobj, cplaylist->curr_seq_ref, etc. [20/05/13 - Maybe Fixed].
 * Objectify PraghaRelatedInfo dialog , and try to update lyrics automatically.
 * Complete PraghaSidebar API, to add new tabs.. ie PraghaRelatedInfo ¿?
+* Fix regressions introduced on 1.1.2 before releasing any new version: [Added 20/05/13]
+ - Stop importing playlists.
+ - No highlighting search found in the playlist.
 * ...
 * Release Pragha 1.1.3
 
