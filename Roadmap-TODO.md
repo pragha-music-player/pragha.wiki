@@ -5,7 +5,7 @@
 2. Some reorganization and cleanup of the code. Some progrees here.
 
 ## Short term plans. (Updated 20/05/13)
-* Porting the rest of preferences PraghaPreferences.
+* Porting the rest of preferences PraghaPreferences. [DONE: 20/07/12]
 * Objectify pragha-playlist.c? (I would like, but it is unlikely)
  - The major impediment is 'cwin->backend' and 'cwin->cdbase'. [20/05/13 - Almost fixed]
 * Find alternatives to cwin->cstate->curr_mobj, cplaylist->curr_seq_ref, etc. [20/05/13 - Maybe Fixed].
