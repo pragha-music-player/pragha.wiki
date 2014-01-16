@@ -1,4 +1,14 @@
+# Roadmap to Pragha 1.3.0/1.4.0
+1. Depends on GTK+-3 >= 3.2 and glib+-2.28
+2. The plugins are completely optional. For example, devices is EXPERIMENTAL! compile only for testing.
+3. ...
+
+## TODO to 1.3.0 (1.4.beta)
+* Fix gtk deprectation warnings. (Mainly GtkUIManager)
+* ...
+
 # Roadmap to Pragha 1.2
+## NOTE: Not found great interest, so jump efforts to 1.3.0/1.4.0 with gtk3 and gstreamer1.
 
 ## Those are the only current plans.
 1. Still depends on GTK+-2 and glib+-2.28 [1]
@@ -6,7 +16,7 @@
 
 ## Short term plans. (Updated 20/05/13)
 * Porting the rest of preferences PraghaPreferences. [DONE: 20/07/12]
-* Objectify pragha-playlist.c? (I would like, but it is unlikely)
+* Objectify pragha-playlist.c? (I would like, but it is unlikely) [DONE]
  - The major impediment is 'cwin->backend' and 'cwin->cdbase'. [20/05/13 - Almost fixed] [DONE: 24/10/13]
 * Find alternatives to cwin->cstate->curr_mobj, cplaylist->curr_seq_ref, etc. [20/05/13 - Maybe Fixed][DONE: 24/10/13]
 * Objectify PraghaRelatedInfo dialog , and try to update lyrics automatically.
